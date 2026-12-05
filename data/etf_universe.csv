@@ -86,6 +86,7 @@ ADIV,ADIV,Guinness Atkinson Asia Pacific Dividend Builder ETF,P,False
 ADME,ADME,Aptus Drawdown Managed Equity ETF,Z,False
 ADPV,ADPV,Adaptiv Select ETF,P,False
 ADVE,ADVE,Matthews Asia Dividend Active ETF,P,False
+AECO,AECO,Wedbush Analog Economy ETF,F,False
 AEHG,AEHG,Leverage Shares 2X Long AEHR Daily ETF,Z,True
 AEMC,AEMC,Harbor AlphaEdge Mid Cap Core ETF,P,False
 AEMG,AEMG,Harbor AlphaEdge Mid Cap Growth ETF,P,False
@@ -114,6 +115,7 @@ AGGH,AGGH,Simplify Aggregate Bond ETF,P,False
 AGGM,AGGM,iShares 1-10 Year U.S. Aggregate Bond ETF,P,False
 AGGS,AGGS,Harbor Disciplined Bond ETF,P,False
 AGGY,AGGY,WisdomTree Yield Enhanced U.S. Aggregate Bond Fund,P,False
+AGII,AGII,REX AI Growth & Income ETF,Q,False
 AGIQ,AGIQ,SoFi Agentic AI ETF,P,False
 AGIX,AGIX,KraneShares Public-Private AI & Technology ETF,Q,False
 AGMI,AGMI,Themes Silver Miners ETF,Q,False
@@ -852,6 +854,7 @@ CGHY,CGHY,Capital Group High Yield Bond ETF,P,False
 CGIB,CGIB,Capital Group International Bond ETF (USD-Hedged),P,False
 CGIC,CGIC,Capital Group International Core Equity ETF,P,False
 CGIE,CGIE,Capital Group International Equity ETF,P,False
+CGII,CGII,REX Crypto Growth & Income ETF,Q,False
 CGMI,CGMI,Capital Group Multi-Asset Income ETF,P,False
 CGMM,CGMM,Capital Group U.S. Small and Mid Cap ETF,P,False
 CGMS,CGMS,Capital Group U.S. Multi-Sector Income ETF,P,False
@@ -965,14 +968,16 @@ COZX,COZX,Tradr 2X Long CORZ Daily ETF,Z,True
 CPAG,CPAG,F/m Compoundr U.S. Aggregate Bond ETF,Q,False
 CPAI,CPAI,Counterpoint Quantitative Equity ETF,N,False
 CPER,CPER,United States Copper Index Fund ETV,P,False
-CPHY,CPHY,F/m Compoundr High Yield Bond ETF,Q,False
 CPII,CPII,American Beacon Ionic Inflation Protection ETF,P,False
 CPLB,CPLB,NYLIM MacKay Core Plus Bond ETF,P,False
 CPLS,CPLS,AB Core Plus Bond ETF,Q,False
+CPMN,CPMN,WisdomTree Efficient Copper Plus Copper Miners Fund,Z,False
 CPNJ,CPNJ,Calamos Nasdaq - 100 Structured Alt Protection ETF -June,P,False
 CPNM,CPNM,Calamos Nasdaq-100 Structured Alt Protection ETF - March,P,False
 CPNQ,CPNQ,Calamos Nasdaq-100 Structured Alt Protection ETF December,P,False
 CPNS,CPNS,Calamos Nasdaq-100 Structured Alt Protection ETF  September,P,False
+CPQI,CPQI,Counterpoint Quantitative International Equity ETF,P,False
+CPQL,CPQL,Counterpoint Quantitative Large Equity ETF,P,False
 CPRA,CPRA,Calamos Russell 2000 Structured Alt Protection ETF - April,P,False
 CPRJ,CPRJ,Calamos Russell 2000 Structured Alt Protection ETF  July,P,False
 CPRO,CPRO,Calamos Russell 2000 Structured Alt Protection ETF - October,P,False
@@ -1128,6 +1133,7 @@ DDIV,DDIV,First Trust Dorsey Wright Momentum & Dividend ETF,Q,False
 DDLS,DDLS,WisdomTree Dynamic International SmallCap Equity Fund,Z,False
 DDM,DDM,ProShares Ultra Dow30,P,True
 DDNQ,DDNQ,Innovator Growth-100 Dual Directional 5 Buffer ETF - Quarterly,Z,False
+DDRX,DDRX,Themes Memory ETF,Z,False
 DDSQ,DDSQ,Innovator Equity Dual Directional 5 Buffer ETF - Quarterly,Z,False
 DDTA,DDTA,Innovator Equity Dual Directional 10 Buffer ETF - April,Z,False
 DDTD,DDTD,Innovator Equity Dual Directional 10 Buffer ETF - December,Z,False
@@ -1232,6 +1238,7 @@ DIEM,DIEM,Franklin Emerging Market Core Dividend Tilt Index ETF,P,False
 DIG,DIG,ProShares Ultra Energy,P,True
 DIHP,DIHP,Dimensional International High Profitability ETF,Z,False
 DIM,DIM,WisdomTree International MidCap Dividend Fund,P,False
+DINK,DINK,Roundhill S&P 500 Defensive Income ETF,Z,False
 DINT,DINT,Davis Select International ETF,Z,False
 DIPR,DIPR,Corgi Space & Satellite Communications ETF,Z,False
 DIPS,DIPS,YieldMax Short NVDA Option Income Strategy ETF,P,True
@@ -1294,6 +1301,7 @@ DRAL,DRAL,Defiance Daily Target 2X Long DRAM ETF,Z,True
 DRAM,DRAM,Roundhill Memory ETF,Z,False
 DRAY,DRAY,YieldMax DKNG Option Income Strategy ETF,P,False
 DRES,DRES,GMO Domestic Resilience ETF,P,False
+DRFT,DRFT,The Sector Rotation Long/Short ETF,P,True
 DRGN,DRGN,Themes China Generative Artificial Intelligence ETF,Z,False
 DRIP,DRIP,Direxion Daily S&P Oil & Gas Exp. & Prod. Bear 2X ETF,P,True
 DRIV,DRIV,Global X Autonomous & Electric Vehicles ETF,Q,False
@@ -1666,6 +1674,7 @@ FCA,FCA,First Trust China AlphaDEX Fund,Q,False
 FCAL,FCAL,First Trust California Municipal High income ETF,Q,False
 FCBD,FCBD,Frontier Asset Core Bond ETF,P,False
 FCEF,FCEF,First Trust Income Opportunities ETF,Q,False
+FCEX,FCEX,Tradr 2X Long FCEL Daily ETF,Z,True
 FCFY,FCFY,First Trust S&P 500 Diversified Free Cash Flow ETF,P,False
 FCG,FCG,First Trust Natural Gas ETF,P,False
 FCLD,FCLD,Fidelity Cloud Computing ETF,Z,False
@@ -1778,6 +1787,7 @@ FIDU,FIDU,Fidelity MSCI Industrials Index ETF,P,False
 FIFT,FIFT,HCM Select 50 ETF,F,False
 FIGB,FIGB,Fidelity Investment Grade Bond ETF,P,False
 FIGG,FIGG,Leverage Shares 2x Long FIG Daily ETF,Q,True
+FII,FII,REX FANG & Innovation Growth & Income ETF,Q,False
 FIIG,FIIG,First Trust Intermediate Duration Investment Grade Corporate ETF,P,False
 FIMU,FIMU,Fidelity Intermediate Municipal Income ETF,Q,False
 FINA,FINA,Fidelity MSCI North American Subset Index ETF,P,False
@@ -1837,7 +1847,7 @@ FLMX,FLMX,Franklin FTSE Mexico ETF,P,False
 FLN,FLN,First Trust Latin America AlphaDEX Fund,Q,False
 FLOT,FLOT,iShares Floating Rate Bond ETF,Z,False
 FLOW,FLOW,Global X U.S. Cash Flow Kings 100 ETF,P,False
-FLQL,FLQL,Franklin U.S. Large Cap Multifactor Index ETF,Z,False
+FLQL,FLQL,Franklin Core U.S. Enhanced Equity ETF,Z,False
 FLQM,FLQM,Franklin U.S. Mid Cap Multifactor Index ETF,Z,False
 FLQS,FLQS,Franklin U.S. Small Cap Multifactor Index ETF,Z,False
 FLRG,FLRG,Fidelity U.S. Multifactor ETF,P,False
@@ -2190,10 +2200,12 @@ GRW,GRW,TCW Durable Growth ETF,Q,False
 GSC,GSC,Goldman Sachs Small Cap Equity ETF,P,False
 GSCZ,GSCZ,Goldman Sachs Securitized Income ETF,P,False
 GSEE,GSEE,Goldman Sachs MarketBeta Emerging Markets Equity ETF,Z,False
+GSEF,GSEF,GuideStone Funds Equity Index ETF,P,False
 GSEP,GSEP,FT Vest U.S. Equity Moderate Buffer ETF - September,Z,False
 GSEU,GSEU,Goldman Sachs ActiveBeta Europe Equity ETF,P,False
 GSEW,GSEW,Goldman Sachs Equal Weight U.S. Large Cap Equity ETF,Z,False
 GSG,GSG,iShares GSCI Commodity-Indexed Trust Fund,P,False
+GSGF,GSGF,GuideStone Funds Growth Equity Index ETF,P,False
 GSGO,GSGO,Goldman Sachs Growth Opportunities ETF,Q,False
 GSIB,GSIB,Themes Global Systemically Important Banks ETF,Q,False
 GSID,GSID,Goldman Sachs MarketBeta International Equity ETF,Z,False
@@ -2207,7 +2219,9 @@ GSSC,GSSC,GS ActiveBeta U.S. Small Cap Equity ETF,P,False
 GSST,GSST,Goldman Sachs Ultra Short Bond ETF,Z,False
 GSUI,GSUI,Grayscale Sui Staking ETF,P,False
 GSUS,GSUS,Goldman Sachs MarketBeta U.S. Equity ETF,Z,False
+GSVF,GSVF,GuideStone Funds Value Equity Index ETF,P,False
 GSWO,GSWO,Goldman Sachs ActiveBeta World Equity ETF,Z,False
+GSXF,GSXF,GuideStone Funds International Equity Index ETF,P,False
 GSY,GSY,Invesco Ultra Short Duration ETF,P,False
 GTEK,GTEK,Goldman Sachs Future Tech Leaders Equity ETF,P,False
 GTIP,GTIP,Goldman Sachs Access Inflation Protected USD Bond ETF,Z,False
@@ -2302,7 +2316,6 @@ HFIX,HFIX,Nomura High Yield Total Return ETF,P,False
 HFMF,HFMF,Unlimited HFMF Managed Futures ETF,N,False
 HFND,HFND,Unlimited HFND Multi-Strategy Return Tracker ETF,N,False
 HFSI,HFSI,Hartford Strategic Income ETF,Z,False
-HFSP,HFSP,TradersAI Large Cap Equity & Cash ETF,Q,False
 HFXI,HFXI,NYLIM FTSE International Equity Currency Neutral ETF,P,False
 HGER,HGER,Harbor Commodity All-Weather Strategy ETF,N,False
 HGRO,HGRO,Hedgeye Quality Growth ETF,P,False
@@ -2402,6 +2415,7 @@ HYSA,HYSA,BondBloxx High Yield Income ETF,P,False
 HYSD,HYSD,Columbia Short Duration High Yield ETF,P,False
 HYTI,HYTI,FT Vest High Yield & Target Income ETF,P,False
 HYTR,HYTR,Counterpoint High Yield Trend ETF,N,False
+HYUG,HYUG,Leverage Shares Hyundai Group ETF,Z,True
 HYUP,HYUP,Xtrackers High Beta High Yield Bond ETF,P,False
 HYXF,HYXF,iShares ESG Advanced High Yield Corporate Bond ETF,Q,False
 HYZD,HYZD,WisdomTree Interest Rate Hedged High Yield Bond Fund,Q,False
@@ -2459,7 +2473,6 @@ IBIM,IBIM,iShares iBonds Oct 2036 Term TIPS ETF,P,False
 IBIT,IBIT,iShares Bitcoin Trust ETF,Q,False
 IBLC,IBLC,iShares Blockchain and Tech ETF,P,False
 IBLY,IBLY,FT Vest Equity Target Income Plus 0-3 Month Treasury ETF,Z,False
-IBMO,IBMO,iShares iBonds Dec 2026 Term Muni Bond ETF,Z,False
 IBMP,IBMP,iShares iBonds Dec 2027 Term Muni Bond ETF,Z,False
 IBMQ,IBMQ,iShares iBonds Dec 2028 Term Muni Bond ETF,Z,False
 IBMR,IBMR,iShares iBonds Dec 2029 Term Muni Bond ETF,Z,False
@@ -2832,6 +2845,7 @@ JHMU,JHMU,John Hancock Dynamic Municipal Bond ETF,P,False
 JHPI,JHPI,John Hancock Preferred Income ETF,P,False
 JHSC,JHSC,John Hancock Multifactor Small Cap ETF,P,False
 JIDE,JIDE,JPMorgan International Dynamic ETF,P,False
+JIDG,JIDG,John Hancock International Dynamic Growth Select ETF,P,False
 JIG,JIG,JPMorgan International Growth ETF,P,False
 JIII,JIII,Janus Henderson Income ETF,P,False
 JINT,JINT,Janus Henderson International Core Alpha ETF,Q,False
@@ -2868,7 +2882,7 @@ JPIB,JPIB,JPMorgan International Bond Opportunities ETF,P,False
 JPIE,JPIE,JPMorgan Income ETF,P,False
 JPIN,JPIN,JPMorgan Diversified Return International Equity ETF,P,False
 JPLD,JPLD,JPMorgan Limited Duration Bond ETF,P,False
-JPMB,JPMB,JPMorgan USD Emerging Markets Sovereign Bond ETF,P,False
+JPMB,JPMB,JPMorgan Active USD Emerging Markets Bond ETF,P,False
 JPME,JPME,JPMorgan Diversified Return U.S. Mid Cap Equity ETF,P,False
 JPND,JPND,MicroSectors -3x Short Japan ETNs,Z,True
 JPNU,JPNU,MicroSectors 3x Long Japan ETNs,Z,True
@@ -3218,6 +3232,7 @@ MEM,MEM,Matthews Emerging Markets Equity Active ETF,P,False
 MEMA,MEMA,Man Active Emerging Markets Alternative ETF,Q,False
 MEME,MEME,Roundhill Meme Stock ETF,P,False
 MEMS,MEMS,Matthews Emerging Markets Discovery Active ETF,Q,False
+MEMT,MEMT,Tradr Triple Threat 2X Long Memory Daily ETF,Z,True
 MEMX,MEMX,Matthews Emerging Markets ex China Active ETF,P,False
 METD,METD,Direxion Daily META Bear 1X ETF,Q,True
 METG,METG,Leverage Shares 2X Long META Daily ETF,Z,True
@@ -3286,6 +3301,7 @@ MLPI,MLPI,NEOS MLP & Energy Infrastructure High Income ETF,Z,False
 MLPR,MLPR,ETRACS Quarterly Pay 1.5X Leveraged Alerian MLP Index ETN,P,True
 MLPX,MLPX,Global X MLP & Energy Infrastructure ETF,P,False
 MLRG,MLRG,iShares MSCI USA ETF,P,False
+MLRX,MLRX,iShares MSCI USA Select Screened ETF,P,False
 MMAR,MMAR,Pacer Swan SOS Moderate March ETF,Z,False
 MMAX,MMAX,iShares Large Cap Max Buffer Mar ETF,Z,False
 MMAY,MMAY,Pacer Swan SOS Moderate (May) ETF,Z,False
@@ -3337,6 +3353,7 @@ MRGR,MRGR,ProShares Merger ETF,Z,False
 MRNX,MRNX,Defiance Daily Target 2X Long MRNA ETF,P,True
 MRNY,MRNY,YieldMax MRNA Option Income Strategy ETF,P,False
 MRSK,MRSK,Toews Agility Shares Managed Risk ETF,P,False
+MRVQ,MRVQ,Tradr 2X Short MRVL Daily ETF,Z,True
 MRVU,MRVU,Direxion Daily MRVL Bull 2X ETF,Q,True
 MRVX,MRVX,Corgi MRVL 2x Daily ETF,Z,True
 MSBT,MSBT,Common Units of Beneficial Interest of Morgan Stanley Bitcoin Trust,P,False
@@ -3473,6 +3490,7 @@ NCPB,NCPB,Nuveen Core Plus Bond ETF,Q,False
 NDAA,NDAA,Ned Davis Research 360 Dynamic Allocation ETF,Q,False
 NDEC,NDEC,Innovator Growth-100 Power Buffer ETF - December,Z,False
 NDIA,NDIA,Global X India Active ETF,P,False
+NDII,NDII,REX Nasdaq-100 Growth & Income ETF,Q,False
 NDIV,NDIV,Amplify Energy & Natural Resources Covered Call ETF,P,False
 NDOW,NDOW,Anydrus Advantage ETF,Z,False
 NEAR,NEAR,iShares Short Duration Bond Active ETF,Z,False
@@ -3615,6 +3633,7 @@ OACP,OACP,OneAscent Core Plus Bond ETF,P,False
 OAEM,OAEM,OneAscent Emerging Markets ETF,P,False
 OAIM,OAIM,OneAscent International Equity ETF,P,False
 OAIW,OAIW,OpenAI Lab Ecosystem ETF,P,False
+OAKB,OAKB,Oakmark Bond Fund: ETF Class Shares,P,False
 OAKG,OAKG,Oakmark Global Large Cap ETF,P,False
 OAKI,OAKI,Oakmark International Large Cap ETF,P,False
 OAKL,OAKL,Oakmark U.S. Concentrated ETF,P,False
@@ -3681,6 +3700,7 @@ OPEX,OPEX,Tradr 2X Long OPEN Daily ETF,Z,True
 OPPE,OPPE,WisdomTree European Opportunities Fund,P,False
 OPPG,OPPG,WisdomTree GeoAlpha Opportunities Fund,P,False
 OPPJ,OPPJ,WisdomTree Japan Opportunities Fund,Q,False
+OPTC,OPTC,Themes Optical ETF,Z,False
 OPTO,OPTO,Tuttle Capital Photonics Income Blast ETF,Z,False
 OPTZ,OPTZ,Optimize Strategy Index ETF,Q,False
 ORAC,ORAC,Corgi ORCL 2x Daily ETF,Z,True
@@ -3800,6 +3820,7 @@ PEXL,PEXL,Pacer US Export Leaders ETF,P,False
 PEY,PEY,Invesco High Yield Equity Dividend Achievers ETF,Q,False
 PEZ,PEZ,Invesco Dorsey Wright Consumer Cyclicals Momentum ETF,Q,False
 PFDE,PFDE,Pathfinder Disciplined US Equity ETF,Q,False
+PFDM,PFDM,Pathfinder Disciplined Midcap Equity ETF,Q,False
 PFEB,PFEB,Innovator U.S. Equity Power Buffer ETF - February,Z,False
 PFF,PFF,iShares Preferred and Income Securities ETF,Q,False
 PFFA,PFFA,Virtus InfraCap U.S. Preferred Stock ETF,P,False
@@ -4155,6 +4176,7 @@ QTUM,QTUM,Defiance Quantum ETF,Q,False
 QTUP,QTUP,Defiance Long Pure Quantum ETF,Z,False
 QUA,QUA,Corgi QBTS 2x Daily ETF,Z,True
 QUAL,QUAL,iShares MSCI USA Quality Factor ETF,Z,False
+QUAT,QUAT,Tradr Triple Threat 2X Long Quantum Daily ETF,Z,True
 QUBX,QUBX,Tradr 2X Long QUBT Daily ETF,Z,True
 QUIZ,QUIZ,Zacks Quality International ETF,P,False
 QUS,QUS,State Street SPDR MSCI USA StrategicFactors ETF,P,False
@@ -4366,6 +4388,7 @@ SAGP,SAGP,Strategas Global Policy Opportunities ETF,P,False
 SALI,SALI,Schroders US Autocallable Ladder Income ETF,P,False
 SAMM,SAMM,Strategas Macro Momentum ETF,P,False
 SAMT,SAMT,Strategas Macro Thematic Opportunities ETF,P,False
+SAMU,SAMU,Leverage Shares Samsung Group ETF,Z,True
 SAPH,SAPH,SAP SE ADRhedged,P,False
 SARK,SARK,Tradr 1X Short Innovation Daily ETF,Q,True
 SASS,SASS,M.D. Sass Concentrated Value ETF,P,False
@@ -4546,6 +4569,7 @@ SJNK,SJNK,State Street SPDR Bloomberg Short Term High Yield Bond ETF,P,False
 SK,SK,Corgi SK hynix 2x Daily ETF,Z,True
 SKDD,SKDD,GraniteShares 2x Short SK Hynix Daily ETF,Q,True
 SKF,SKF,ProShares UltraShort Financials,P,True
+SKHH,SKHH,Leverage Shares SK Group ETF,Z,True
 SKHL,SKHL,Direxion Daily SK Hynix Bull 2X ETF,P,True
 SKHQ,SKHQ,Leverage Shares 2X Short Sk Hynix Daily ETF,Z,True
 SKHU,SKHU,ProShares Ultra SK hynix,P,True
@@ -4657,6 +4681,7 @@ SPAB,SPAB,State Street SPDR Portfolio Aggregate Bond Index ETF,P,False
 SPAL,SPAL,GraniteShares 2x Long SpaceX Daily ETF,Z,True
 SPAM,SPAM,Themes Cybersecurity ETF,Q,False
 SPAQ,SPAQ,Horizon Kinetics SPAC Active ETF,Q,False
+SPAT,SPAT,Tradr Triple Threat 2X Long Space Daily ETF,Z,True
 SPAX,SPAX,T-REX 2X Long SPCX Daily Target ETF,P,True
 SPBC,SPBC,Simplify US Equity PLUS Bitcoin Strategy ETF,Q,False
 SPBO,SPBO,State Street SPDR Portfolio Corporate Bond Index ETF,P,False
@@ -4925,7 +4950,6 @@ THLV,THLV,THOR Equal Weight Low Volatility ETF,N,False
 THMR,THMR,THOR AdaptiveRisk Dynamic ETF,N,False
 THMZ,THMZ,Lazard Equity Megatrends ETF,Q,False
 THNQ,THNQ,ROBO Global Artificial Intelligence ETF,P,False
-THNR,THNR,Amplify Weight Loss Drug & Treatment ETF,P,False
 THOR,THOR,Thornburg Premium Income Builder ETF,P,False
 THRO,THRO,iShares U.S. Thematic Rotation Active ETF,P,False
 THRU,THRU,Tema Commodity Infrastructure ETF,F,False
@@ -5161,7 +5185,6 @@ UCOP,UCOP,ProShares Ultra Copper K-1 Free ETF,P,True
 UCRD,UCRD,VictoryShares Corporate Bond ETF,Q,False
 UCTX,UCTX,Corgi UCTT 2x Daily ETF,Z,True
 UDEC,UDEC,Innovator U.S. Equity Ultra Buffer ETF - December,Z,True
-UDI,UDI,USCF Dividend Income Fund,P,False
 UDIV,UDIV,Franklin U.S. Core Dividend Tilt Index ETF,P,False
 UDN,UDN,Invesco DB USD Index Bearish ETF,P,False
 UDOW,UDOW,ProShares UltraPro Dow30,P,True
@@ -5375,6 +5398,7 @@ VIOV,VIOV,Vanguard S&P Small-Cap 600 Value ETF,P,False
 VIS,VIS,Vanguard Industrials ETF,P,False
 VIXM,VIXM,VIX Mid-Term Futures ETF,Z,False
 VIXY,VIXY,VIX Short-Term Futures ETF,Z,False
+VLOX,VLOX,Tradr 2X Long VLO Daily ETF,Z,True
 VLU,VLU,State Street SPDR S&P 1500 Value Tilt ETF,P,False
 VLUE,VLUE,iShares MSCI USA Value Factor ETF,Z,False
 VMAX,VMAX,Hartford US Value ETF,Z,False
@@ -5679,6 +5703,7 @@ XPEG,XPEG,Leverage Shares 2X Long XPEV Daily ETF,Q,True
 XPH,XPH,State Street SPDR S&P Pharmaceuticals ETF,P,False
 XPND,XPND,First Trust Expanded Technology ETF,P,False
 XPP,XPP,ProShares Ultra FTSE China 50,P,True
+XPU,XPU,KICK CPU Index ETF,Q,False
 XQBT,XQBT,Amplify Top 10 Quantum ETF,P,False
 XQQI,XQQI,NEOS Boosted Nasdaq-100 High Income ETF,Q,False
 XQTM,XQTM,Corgi Quantum Computing 2x Daily ETF,Z,True
@@ -5724,6 +5749,7 @@ XUSM,XUSM,MarketDesk International Momentum ETF,Q,False
 XUSP,XUSP,Innovator Uncapped Accelerated U.S. Equity ETF,Z,False
 XV,XV,Simplify Target 15 Distribution ETF,P,False
 XVAD,XVAD,FT Vest AMD & Target Income ETF,Z,False
+XVAI,XVAI,FT Vest ANT & Target Income ETF,Z,False
 XVAP,XVAP,FT Vest AAPL & Target Income ETF,Z,False
 XVAZ,XVAZ,FT Vest AMZN & Target Income ETF,Z,False
 XVGL,XVGL,FT Vest GOOG & Target Income ETF,Z,False
