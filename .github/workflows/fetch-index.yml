@@ -1,0 +1,39 @@
+name: Fetch index history
+
+on:
+  workflow_dispatch:
+  push:
+    paths: [".github/workflows/fetch-index.yml"]
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install yfinance pandas
+      - run: |
+          python - <<'PY'
+          import yfinance as yf, pandas as pd
+          tick = {"^GSPC": "SP500", "^SP500TR": "SP500TR", "^VIX": "VIX", "^IRX": "TBILL3M"}
+          out = {}
+          for t, n in tick.items():
+              d = yf.download(t, start="1927-01-01", auto_adjust=False, progress=False)["Close"]
+              out[n] = d.iloc[:, 0] if hasattr(d, "columns") else d
+              print(n, out[n].dropna().index.min(), out[n].dropna().index.max())
+          pd.DataFrame(out).to_csv("data/index_history.csv")
+          PY
+      - name: Commit data
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add data/index_history.csv
+          git commit -m "Index history $(date -u +%F) [skip ci]" || echo "no changes"
+          git pull --rebase
+          git push
