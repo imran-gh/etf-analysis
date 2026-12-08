@@ -16,13 +16,13 @@ R = r.values; MONTH = 21; H = TERM * MONTH; P = 2500 / TERM
 def outcome(i):
     a, loan, b, acc = 2500.0, 2500.0, 0.0, 0.0
     for k in range(H):
-        j = i + k; a *= 1 + R[j]; b *= 1 + R[j]
+        j = i + k + 1; a *= 1 + R[j]; b *= 1 + R[j]   # from the day after the signal day
         acc += loan * MR[j]                       # interest accrues daily, paid monthly
         if (k + 1) % MONTH == 0:
             pay = min(P, loan) + acc; loan -= min(P, loan); acc = 0.0
             b += pay                              # no-loan plan invests the same cash
     return a - loan - b
-idx = r.index; S = [i for i in range(len(R) - H) if idx[i].weekday() == 4]
+idx = r.index; S = [i for i in range(len(R) - H - 1) if idx[i].weekday() == 4]
 res = pd.DataFrame({"diff": [outcome(i) for i in S], "dd": dd[S], "above": above[S]}, index=idx[S])
 def f(s):
     return f"n={len(s):5d} win {(s>0).mean():4.0%} avg {s.mean():+5.0f} median {s.median():+5.0f} worst {s.min():+6.0f} ({s.idxmin().date()})"

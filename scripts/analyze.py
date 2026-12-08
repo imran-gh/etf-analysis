@@ -47,7 +47,9 @@ cols = list(dret.columns)
 rf_d = px[RF].ffill().pct_change(fill_method=None)
 rf_m = ((1 + rf_d).resample("ME").prod() - 1).fillna(0)
 mret = (1 + dret).resample("ME").prod() - 1
-mret = mret.iloc[:-1] if mret.index[-1].month == last.month and last.day < 25 else mret
+# keep complete months only: drop the last month unless the data reaches its final business day
+if (last + pd.offsets.BDay(1)).month == last.month:
+    mret = mret.iloc[:-1]
 
 def metrics(m, d, rf_m):
     """m: monthly returns frame, d: daily returns frame, rf_m: monthly rf series"""

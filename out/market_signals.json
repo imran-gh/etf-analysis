@@ -38,5 +38,6 @@
   "meaning": "No recession signs flashing."
  },
  "dip_changed": false,
- "recession_changed": false
+ "recession_changed": false,
+ "previous": null
 }

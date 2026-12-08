@@ -5,7 +5,7 @@ on:
   push:
     paths: ["scripts/fetch_etfs.py"]
   schedule:
-    - cron: "17 23 * * 5"   # optional: refresh every Friday after close (UTC)
+    - cron: "17 23 * * 5"   # every Friday after the close (UTC)
 
 permissions:
   contents: write
@@ -21,6 +21,15 @@ jobs:
           python-version: "3.12"
       - run: pip install yfinance pandas pyarrow requests scipy
       - run: python scripts/fetch_etfs.py
+      # The price file is about 36 MB and changes completely every week. Committing it would add
+      # about 36 MB to the repository each week, so it is published as a release file instead
+      # (each upload replaces the previous one) and git only keeps the small files.
+      - name: Publish the price file as a release file
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view data-latest >/dev/null 2>&1 || gh release create data-latest --title "Latest ETF price data" --notes "prices.parquet: daily adjusted closes for every US-listed ETF, refreshed weekly. Kept here instead of in git history so the repository stays small. Download with scripts/get_prices.sh."
+          gh release upload data-latest data/prices.parquet --clobber
       - name: Refresh ETF screen
         continue-on-error: true
         run: |
@@ -28,10 +37,11 @@ jobs:
           python scripts/combos_long.py
           python scripts/make_dash_csv.py
           python scripts/screen_summary.py
-      - name: Commit data
+      - name: Commit small files
         run: |
           git config user.name "github-actions"
           git config user.email "actions@github.com"
-          git add data/ out/
-          git commit -m "ETF data $(date -u +%F)" || echo "no changes"
+          git add data/etf_universe.csv data/fetch_log.txt out/
+          git commit -m "ETF data $(date -u +%F) [skip ci]" || echo "no changes"
+          git pull --rebase
           git push

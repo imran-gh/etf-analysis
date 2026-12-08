@@ -10,7 +10,7 @@
  "drawdown": -0.07627515827754017,
  "ma50": 7550.568798828125,
  "ma200": 7368.8255615234375,
- "vix": 23.260000228881836,
+ "vix": 23.26000022888184,
  "yield_curve_10y_3m": 0.7720003128051758,
  "checks": [
   {
@@ -30,19 +30,30 @@
   }
  ],
  "history": {
-  "lose": "44%",
-  "typical": "+$20",
-  "bad": "-$152",
-  "worst": "-$361"
+  "period": [
+   "1962-01-05",
+   "2025-11-28"
+  ],
+  "weeks": 947,
+  "separate_periods": 50,
+  "loan_per_1000": {
+   "lost": 0.43189017951425557,
+   "mean": 21.25167538153587,
+   "p10": -150.21174540065635,
+   "worst": -365.82262660510935
+  },
+  "lev2_per_1000": {
+   "worse": 0.37486800422386485,
+   "mean": 64.2933472950281,
+   "worst": -312.97787989761844,
+   "abs_mean": 0.18015815540943717,
+   "abs_up": 0.6863780359028511,
+   "abs_worst": -0.7670325233187056,
+   "dip_worst": -0.8068195071804681
+  }
  },
  "leveraged_etf": {
-  "window_open": false,
-  "history": {
-   "worse": "37%",
-   "typical": "+$64",
-   "worst": "-$313",
-   "dip": "-$807"
-  }
+  "window_open": false
  },
  "stress_test": "Stress test: in other markets (Nasdaq 2000, Japan, Europe 2002) this same signal was followed by losses of 50\u201380% on a 2\u00d7 fund and up to $380 per $1,000 borrowed, and in Japan it had no edge. US numbers come from only 12 green periods. Keep any loan or leveraged slice small (about 10% of the account for a 2\u00d7 fund)."
 }

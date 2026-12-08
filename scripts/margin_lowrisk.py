@@ -38,12 +38,12 @@ def outcome(i):
     a, loan, b, acc = LOAN, LOAN, 0.0, 0.0
     worst_gap = 0.0
     for k in range(H):
-        j = i + k; a *= 1 + R[j]; b *= 1 + R[j]; acc += loan * MR[j]
+        j = i + k + 1; a *= 1 + R[j]; b *= 1 + R[j]; acc += loan * MR[j]   # from the day after the signal day
         if (k + 1) % MONTH == 0:
             pay = min(P, loan) + acc; loan -= min(P, loan); acc = 0.0; b += pay
         worst_gap = min(worst_gap, a - loan - acc - b)
     return a - loan - b, worst_gap
-S = [i for i in range(len(R) - H) if idx[i].weekday() == 4]
+S = [i for i in range(len(R) - H - 1) if idx[i].weekday() == 4]
 o = [outcome(i) for i in S]
 res = feat.iloc[S].copy()
 res["diff"] = [x[0] for x in o]; res["worst_during"] = [x[1] for x in o]

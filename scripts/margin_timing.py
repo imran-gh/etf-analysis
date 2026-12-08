@@ -41,7 +41,7 @@ MONTH = 21; H = 12 * MONTH
 def outcome(i):
     a_inv, loan, b_inv = 2500.0, 2500.0, 0.0
     for k in range(H):
-        j = i + k
+        j = i + k + 1          # invest from the day AFTER the signal day (no look-ahead)
         a_inv *= 1 + R[j]; b_inv *= 1 + R[j]
         if loan > 0: loan *= 1 + MR[j]
         if (k + 1) % MONTH == 0:
@@ -50,7 +50,7 @@ def outcome(i):
     return a_inv - loan - b_inv
 
 idx = r.index
-starts = [i for i in range(n - H) if idx[i].weekday() == 4]
+starts = [i for i in range(n - H - 1) if idx[i].weekday() == 4]
 res = pd.DataFrame({
     "date": idx[starts],
     "diff": [outcome(i) for i in starts],

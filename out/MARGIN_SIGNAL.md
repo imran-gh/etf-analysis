@@ -9,9 +9,9 @@ In this zone for 2 trading days
 | S&P above its 200-day average | ❌ | -2.0% vs 200-day avg 7,369 |
 | 50-day average above 200-day average | ✅ | 50-day 7,551 vs 200-day 7,369 |
 
-History in this zone (per $1,000 borrowed, repaid over 12 months, 1962–2025): lost money 44% of the time · typical +$20 · bad case -$152 · worst -$361
+Margin loan history in this zone (S&P 500, 1962–2025, 50 separate periods; per $1,000 borrowed, repaid over 12 months): lost money 43% of the time · average +$21 · bad case -$150 · worst -$366
 
-Leveraged ETF (2× S&P slice such as SSO, held a little over 12 months so any gain is long-term for tax; never 3×): not a buy window — vs keeping it in the S&P, history in this zone per $1,000: worse 37% of the time · typical +$64 · worst -$313 · the slice itself dipped as much as -$807 during the year
+Leveraged ETF (2× S&P slice such as SSO, held a little over 12 months so any gain is long-term for tax; never 3×): not a buy window — history in this zone: the 2× fund returned +18% on average over the next year, was up 69% of the time, worst year -77%, worst dip on the way -81%; versus the plain S&P per $1,000: behind 37% of the time · average +$64 · worst -$313
 
 Stress test: in other markets (Nasdaq 2000, Japan, Europe 2002) this same signal was followed by losses of 50–80% on a 2× fund and up to $380 per $1,000 borrowed, and in Japan it had no edge. US numbers come from only 12 green periods. Keep any loan or leveraged slice small (about 10% of the account for a 2× fund).
 

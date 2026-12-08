@@ -66,14 +66,18 @@ meaning = {"🔴 WARNING": "Several recession signs are flashing. Be cautious ab
 
 sig = dict(date=str(date.date()), sp500=p, high=h, drawdown=dd, dip=dip, dip_levels=next_levels,
            recession=dict(gauge=gauge, warnings=n_warn, checks_available=n_ok, checks=checks, meaning=meaning))
-prev = None
-if os.path.exists("out/market_signals.json"):
-    try:
-        prev = json.load(open("out/market_signals.json"))
-    except Exception:
-        prev = None
-sig["dip_changed"] = bool(prev and prev.get("dip", {}).get("label") != dip["label"] and prev.get("date") != sig["date"])
-sig["recession_changed"] = bool(prev and prev.get("recession", {}).get("gauge") != gauge and prev.get("date") != sig["date"])
+# "changed" compares with the last EARLIER trading day in the history file, so re-running the job
+# on the same day can never hide a change.
+os.makedirs("out", exist_ok=True)
+hist_path = "out/market_signals_history.csv"
+hist = pd.read_csv(hist_path) if os.path.exists(hist_path) else pd.DataFrame(columns=["date", "dip", "recession"])
+earlier = hist[hist.date < sig["date"]]
+prev = earlier.iloc[-1] if len(earlier) else None
+sig["dip_changed"] = bool(prev is not None and prev["dip"] != dip["label"])
+sig["recession_changed"] = bool(prev is not None and prev["recession"] != gauge)
+sig["previous"] = None if prev is None else dict(date=prev["date"], dip=prev["dip"], recession=prev["recession"])
+hist = pd.concat([hist[hist.date != sig["date"]], pd.DataFrame([dict(date=sig["date"], dip=dip["label"], recession=gauge)])])
+hist.to_csv(hist_path, index=False)
 os.makedirs("out", exist_ok=True)
 json.dump(sig, open("out/market_signals.json", "w"), indent=1)
 

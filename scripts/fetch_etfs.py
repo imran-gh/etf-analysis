@@ -28,6 +28,7 @@ lev = re.compile(r"\b(2X|3X|-1X|-2X|-3X|ULTRA\w*|INVERSE|BEAR|LEVERAGED?|DAILY)\
                  r"|\bSHORT\b(?![- ]?(TERM|DURATION|MATURITY|TREASURY|BOND|INCOME|CORP|HIGH|MUNI|TIPS|INVEST|GOVERN|DATED))", re.I)
 # ultra-short-duration bond funds are ordinary, unleveraged funds
 plain_bond = re.compile(r"ULTRA.?SHORT (INCOME|BOND|FIXED|TREASURY|DURATION|TERM|MUNI|GOVERN)", re.I)
+etf["Security Name"] = etf["Security Name"].fillna("").astype(str)      # a missing name must not crash the run
 etf["leveraged_or_inverse"] = etf["Security Name"].map(lambda n: bool(lev.search(n)) and not (plain_bond.search(n) and "PROSHARES" not in n.upper()))
 etf["yf_symbol"] = etf["Symbol"].str.replace(".", "-", regex=False)
 etf = etf[["Symbol", "yf_symbol", "Security Name", "Listing Exchange", "leveraged_or_inverse"]]
@@ -62,6 +63,9 @@ for i in range(0, len(syms), BATCH):
 prices = pd.concat(frames, axis=1)
 prices = prices.loc[:, prices.notna().sum() > 0]
 missing = sorted(set(syms) - set(prices.columns))
+# If the data source throttled us, stop here rather than overwrite good data with a partial file.
+if prices.shape[1] < 0.9 * len(syms) or prices.shape[0] < 1000:
+    sys.exit(f"Only {prices.shape[1]} of {len(syms)} tickers downloaded ({prices.shape[0]} rows); not saving.")
 prices.to_parquet(f"{OUT}/prices.parquet", compression="zstd")
 
 with open(f"{OUT}/fetch_log.txt", "w") as f:

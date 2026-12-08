@@ -3,7 +3,7 @@ name: Fetch index history
 on:
   workflow_dispatch:
   push:
-    paths: [".github/workflows/fetch-index.yml", "scripts/margin_signal.py", "scripts/market_signals.py"]
+    paths: [".github/workflows/fetch-index.yml", "scripts/margin_signal.py", "scripts/market_signals.py", "scripts/zone_stats.py"]
   schedule:
     - cron: "40 21 * * 1-5"   # every weekday, after the US market close
 
@@ -20,7 +20,8 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install yfinance pandas numpy
-      - run: |
+      - name: Fetch S&P 500, VIX and interest rates
+        run: |
           python - <<'PY'
           import yfinance as yf, pandas as pd
           tick = {"^GSPC": "SP500", "^SP500TR": "SP500TR", "^VIX": "VIX", "^IRX": "TBILL3M", "^TNX": "TSY10Y"}
@@ -29,13 +30,36 @@ jobs:
               d = yf.download(t, start="1927-01-01", auto_adjust=False, progress=False)["Close"]
               out[n] = d.iloc[:, 0] if hasattr(d, "columns") else d
               print(n, out[n].dropna().index.min(), out[n].dropna().index.max())
-          pd.DataFrame(out).to_csv("data/index_history.csv")
+          df = pd.DataFrame(out)
+          if df["SP500"].notna().sum() < 20000:
+              raise SystemExit("S&P 500 history looks incomplete; not saving")
+          df.to_csv("data/index_history.csv")
           PY
-      - name: Fetch other markets (for stress tests)
+      - name: Fetch watchlist prices (for the own-account tracker)
         continue-on-error: true
         run: |
           python - <<'PY'
-          import yfinance as yf, pandas as pd
+          import yfinance as yf, pandas as pd, datetime
+          tickers = ["SPY", "VOO", "VTI", "QQQ", "QQQM", "IWM", "VEA", "VWO", "VXUS", "BND", "TLT", "GLD",
+                     "VGT", "SMH", "SPMO", "QTUM", "VDC", "SCHD", "SSO", "IBIT", "FBTC", "BCOR",
+                     "AAPL", "MSFT", "GOOGL", "AMZN", "NVDA", "META", "TSLA", "ADBE", "POET", "BCS"]
+          start = (datetime.date.today() - datetime.timedelta(days=3 * 365)).isoformat()
+          d = yf.download(tickers, start=start, auto_adjust=True, progress=False)["Close"]
+          d = d.loc[:, d.notna().sum() > 0].round(4)
+          if d.shape[0] > 200 and "SPY" in d:
+              d.to_csv("data/watchlist_prices.csv")
+          print(d.shape, d.index.max())
+          PY
+      - name: Fetch other markets (for stress tests; weekly is enough)
+        continue-on-error: true
+        run: |
+          python - <<'PY'
+          import os, datetime, yfinance as yf, pandas as pd
+          path = "data/world_indexes.csv"
+          if os.path.exists(path):
+              last = pd.read_csv(path, index_col=0, parse_dates=True).index.max()
+              if (pd.Timestamp.today() - last).days < 7:
+                  print("fresh enough, skipping"); raise SystemExit(0)
           tick = {"^IXIC": "NASDAQ", "^NDX": "NASDAQ100", "^N225": "NIKKEI", "^FTSE": "FTSE100", "^GDAXI": "DAX", "^HSI": "HANGSENG", "^STOXX50E": "EUROSTOXX50"}
           out = {}
           for t, n in tick.items():
@@ -46,7 +70,7 @@ jobs:
               except Exception as e:
                   print("failed", n, e)
           if out:
-              pd.DataFrame(out).to_csv("data/world_indexes.csv")
+              pd.DataFrame(out).to_csv(path)
           PY
       - name: Fetch FRED unemployment and credit spreads
         continue-on-error: true
@@ -64,16 +88,17 @@ jobs:
           if out:
               pd.concat(out, axis=1).loc["2000-01-01":].to_csv("data/macro.csv")
           PY
-      - name: Today's margin signal
+      - name: Today's signals
         run: |
-          if [ -f scripts/margin_signal.py ]; then python scripts/margin_signal.py; fi
-          if [ -f scripts/market_signals.py ]; then python scripts/market_signals.py; fi
+          python scripts/zone_stats.py
+          python scripts/margin_signal.py
+          python scripts/market_signals.py
       - name: Commit data
         run: |
           git config user.name "github-actions"
           git config user.email "actions@github.com"
           git add data/index_history.csv out/
-          git add data/macro.csv data/world_indexes.csv 2>/dev/null || true
+          git add data/macro.csv data/world_indexes.csv data/watchlist_prices.csv 2>/dev/null || true
           git commit -m "Index history and margin signal $(date -u +%F) [skip ci]" || echo "no changes"
           git pull --rebase
           git push
