@@ -3,7 +3,9 @@ name: Fetch index history
 on:
   workflow_dispatch:
   push:
-    paths: [".github/workflows/fetch-index.yml"]
+    paths: [".github/workflows/fetch-index.yml", "scripts/margin_signal.py"]
+  schedule:
+    - cron: "40 21 * * 1-5"   # every weekday, after the US market close
 
 permissions:
   contents: write
@@ -17,11 +19,11 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install yfinance pandas
+      - run: pip install yfinance pandas numpy
       - run: |
           python - <<'PY'
           import yfinance as yf, pandas as pd
-          tick = {"^GSPC": "SP500", "^SP500TR": "SP500TR", "^VIX": "VIX", "^IRX": "TBILL3M"}
+          tick = {"^GSPC": "SP500", "^SP500TR": "SP500TR", "^VIX": "VIX", "^IRX": "TBILL3M", "^TNX": "TSY10Y"}
           out = {}
           for t, n in tick.items():
               d = yf.download(t, start="1927-01-01", auto_adjust=False, progress=False)["Close"]
@@ -29,11 +31,14 @@ jobs:
               print(n, out[n].dropna().index.min(), out[n].dropna().index.max())
           pd.DataFrame(out).to_csv("data/index_history.csv")
           PY
+      - name: Today's margin signal
+        run: |
+          if [ -f scripts/margin_signal.py ]; then python scripts/margin_signal.py; fi
       - name: Commit data
         run: |
           git config user.name "github-actions"
           git config user.email "actions@github.com"
-          git add data/index_history.csv
-          git commit -m "Index history $(date -u +%F) [skip ci]" || echo "no changes"
+          git add data/index_history.csv out/ 2>/dev/null || git add data/index_history.csv
+          git commit -m "Index history and margin signal $(date -u +%F) [skip ci]" || echo "no changes"
           git pull --rebase
           git push
