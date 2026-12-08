@@ -11,7 +11,9 @@ In this zone for 2 trading days
 
 History in this zone (per $1,000 borrowed, repaid over 12 months, 1962–2025): lost money 44% of the time · typical +$20 · bad case -$152 · worst -$361
 
-Leveraged ETF (2× S&P slice such as SSO, held 12 months; never 3×): not a buy window — vs keeping it in the S&P, history in this zone per $1,000: worse 37% of the time · typical +$64 · worst -$313 · the slice itself dipped as much as -$807 during the year
+Leveraged ETF (2× S&P slice such as SSO, held a little over 12 months so any gain is long-term for tax; never 3×): not a buy window — vs keeping it in the S&P, history in this zone per $1,000: worse 37% of the time · typical +$64 · worst -$313 · the slice itself dipped as much as -$807 during the year
+
+Stress test: in other markets (Nasdaq 2000, Japan, Europe 2002) this same signal was followed by losses of 50–80% on a 2× fund and up to $380 per $1,000 borrowed, and in Japan it had no edge. US numbers come from only 12 green periods. Keep any loan or leveraged slice small (about 10% of the account for a 2× fund).
 
 Info only: VIX 23.3 · 10-year minus 3-month yield +0.77 points
 

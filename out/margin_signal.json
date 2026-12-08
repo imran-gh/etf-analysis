@@ -10,7 +10,7 @@
  "drawdown": -0.07627515827754017,
  "ma50": 7550.568798828125,
  "ma200": 7368.8255615234375,
- "vix": 23.260000228881836,
+ "vix": 23.26000022888184,
  "yield_curve_10y_3m": 0.7720003128051758,
  "checks": [
   {
@@ -43,5 +43,6 @@
    "worst": "-$313",
    "dip": "-$807"
   }
- }
+ },
+ "stress_test": "Stress test: in other markets (Nasdaq 2000, Japan, Europe 2002) this same signal was followed by losses of 50\u201380% on a 2\u00d7 fund and up to $380 per $1,000 borrowed, and in Japan it had no edge. US numbers come from only 12 green periods. Keep any loan or leveraged slice small (about 10% of the account for a 2\u00d7 fund)."
 }

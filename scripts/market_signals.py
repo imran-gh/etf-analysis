@@ -22,9 +22,9 @@ p, h = float(px.iloc[-1]), float(px.cummax().iloc[-1]); dd = p / h - 1
 date = px.index[-1]
 
 DIP = [(-0.30, "🟣 DEEP DIP", "30%+ below the high", "next 12 months avg +23%, up 98% of the time (1962–2025)",
-        "Historically the best time to add extra savings."),
+        "In US history the best time to add extra savings (not borrowed money). Not reliable everywhere: in Japan, deep dips were followed by weak returns for decades."),
        (-0.20, "🟢 BIG DIP", "20–30% below the high", "next 12 months avg +12%, up 84% of the time",
-        "A good time to add extra savings, if you have spare cash beyond your emergency fund and debt payments."),
+        "Slightly better than normal in US history, and no edge in several other markets. Fine to add spare cash beyond your emergency fund and debt payments; don't borrow for it."),
        (-0.10, "🟡 CORRECTION", "10–20% below the high", "next 12 months avg +11%, up 77% of the time — about the same as normal",
         "Keep investing as usual; no special advantage yet."),
        (-1e9, "⚪ NORMAL", "within 10% of the high", "next 12 months avg +11%, up 78% of the time",
