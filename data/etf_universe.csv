@@ -2309,6 +2309,7 @@ HERO,HERO,Global X Video Games & Esports ETF,Q,False
 HEWJ,HEWJ,iShares Currency Hedged MSCI Japan ETF,P,False
 HEZU,HEZU,iShares Currency Hedged MSCI Eurozone ETF,P,False
 HF,HF,DGA Core Plus Absolute Return ETF,N,False
+HFA,HFA,NAA Allocation ETF,Z,False
 HFEQ,HFEQ,Unlimited HFEQ Equity Long/Short ETF,N,True
 HFGM,HFGM,Unlimited HFGM Global Macro ETF,N,False
 HFGO,HFGO,Hartford Large Cap Growth ETF,Z,False
@@ -4411,6 +4412,7 @@ SCDS,SCDS,JPMorgan Fundamental Data Science Small Core ETF,Q,False
 SCDV,SCDV,Bahl & Gaynor Small Cap Dividend ETF,P,False
 SCEC,SCEC,Sterling Capital Enhanced Core Bond ETF,Z,False
 SCEP,SCEP,Sterling Capital Hedged Equity Premium Income ETF,Z,False
+SCFL,SCFL,Sterling Capital Large Cap Value Focused Factor ETF,Z,False
 SCHA,SCHA,Schwab U.S. Small-Cap ETF,P,False
 SCHB,SCHB,Schwab U.S. Broad Market ETF,P,False
 SCHC,SCHC,Schwab International Small-Cap Equity ETF,P,False
@@ -4440,14 +4442,17 @@ SCLZ,SCLZ,Swan Enhanced Dividend Income ETF,Z,False
 SCMB,SCMB,Schwab Municipal Bond ETF,P,False
 SCMC,SCMC,Sterling Capital Multi-Strategy Income ETF,Z,False
 SCMY,SCMY,Corgi U.S. Small-Cap 15% Structured Buffer ETF - May Series,Z,False
+SCNC,SCNC,Sterling Capital North Carolina Intermediate Tax-Free ETF,Z,False
 SCNM,SCNM,Sterling Capital National Municipal Bond ETF,Z,False
 SCO,SCO,ProShares UltraShort Bloomberg Crude Oil,P,True
 SCOP,SCOP,Sprott Physical Copper Trust Units,P,False
 SCOW,SCOW,Pacer S&P SmallCap 600 Quality FCF Aristocrats ETF,Z,False
 SCSB,SCSB,Sterling Capital Short Duration Bond ETF,Z,False
 SCSE,SCSE,Corgi U.S. Small-Cap 15% Structured Buffer ETF - September Series,Z,False
+SCSV,SCSV,Sterling Capital Small Cap Value ETF,Z,False
 SCUB,SCUB,Sterling Capital Ultra Short Bond ETF,Z,False
 SCUS,SCUS,Schwab Ultra-Short Income ETF,P,False
+SCVA,SCVA,Sterling Capital Virginia Intermediate Tax-Free ETF,Z,False
 SCYB,SCYB,Schwab High Yield Bond ETF,P,False
 SCZ,SCZ,iShares MSCI EAFE Small-Cap ETF,Q,False
 SDC,SDC,KICK Space Data Center & Infrastructure Index ETF,Q,False
