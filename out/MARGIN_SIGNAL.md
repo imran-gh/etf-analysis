@@ -11,6 +11,8 @@ In this zone for 2 trading days
 
 History in this zone (per $1,000 borrowed, repaid over 12 months, 1962–2025): lost money 44% of the time · typical +$20 · bad case -$152 · worst -$361
 
+Leveraged ETF (2× S&P slice such as SSO, held 12 months; never 3×): not a buy window — vs keeping it in the S&P, history in this zone per $1,000: worse 37% of the time · typical +$64 · worst -$313 · the slice itself dipped as much as -$807 during the year
+
 Info only: VIX 23.3 · 10-year minus 3-month yield +0.77 points
 
 Personal rules: debt paid off first · loan at most 25% of your own money · low-rate broker · repay within 12 months.
