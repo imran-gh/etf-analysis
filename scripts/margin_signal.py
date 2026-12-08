@@ -19,7 +19,7 @@ HIST = {  # per $1,000 borrowed, 1962-2025, from margin_lowrisk.py
 }
 LEV = {  # per $1,000 moved from the S&P 500 into a 2x S&P ETF (e.g. SSO) and held 12 months, 1962-2025 (leverage_timing analysis)
     "GREEN":  dict(worse="22%", typical="+$76", worst="-$113", dip="-$329"),
-    "YELLOW": dict(worse="37%", typical="+$54", worst="-$304", dip="-$700+"),
+    "YELLOW": dict(worse="37%", typical="+$54", worst="-$304", dip="-$780"),
     "RED":    dict(worse="37%", typical="+$64", worst="-$313", dip="-$807"),
 }
 LABEL = {"GREEN": "🟢 GREEN — low risk", "YELLOW": "🟡 YELLOW — normal", "RED": "🔴 RED — avoid"}
