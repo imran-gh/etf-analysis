@@ -1,0 +1,42 @@
+{
+ "date": "2026-12-07",
+ "sp500": 7222.5400390625,
+ "high": 7818.93017578125,
+ "drawdown": -0.07627515827754017,
+ "dip": {
+  "label": "\u26aa NORMAL",
+  "desc": "within 10% of the high",
+  "history": "next 12 months avg +11%, up 78% of the time",
+  "action": "Keep investing as usual."
+ },
+ "dip_levels": {
+  "10% below": 7037,
+  "20% below": 6255,
+  "30% below": 5473
+ },
+ "recession": {
+  "gauge": "\ud83d\udfe2 CALM",
+  "warnings": 0,
+  "checks_available": 3,
+  "checks": [
+   {
+    "name": "Yield curve (10-year minus 3-month)",
+    "warn": false,
+    "detail": "+0.77 points now; not inverted in the last 12 months"
+   },
+   {
+    "name": "Unemployment (Sahm rule)",
+    "warn": false,
+    "detail": "4.0% unemployment (Nov 2026); 3-month avg -0.03 points vs its 12-month low (warning at +0.50)"
+   },
+   {
+    "name": "Credit stress (high-yield bond spread)",
+    "warn": false,
+    "detail": "3.55% (+0.87 vs 3 months ago; warning at 5% or +1.5)"
+   }
+  ],
+  "meaning": "No recession signs flashing."
+ },
+ "dip_changed": false,
+ "recession_changed": false
+}
