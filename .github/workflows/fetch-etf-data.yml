@@ -3,7 +3,7 @@ name: Fetch ETF data
 on:
   workflow_dispatch:        # run manually from the Actions tab on your phone
   push:
-    paths: ["scripts/**", ".github/workflows/fetch-etf-data.yml"]
+    paths: ["scripts/fetch_etfs.py"]
   schedule:
     - cron: "17 23 * * 5"   # optional: refresh every Friday after close (UTC)
 
