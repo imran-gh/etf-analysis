@@ -31,6 +31,23 @@ jobs:
               print(n, out[n].dropna().index.min(), out[n].dropna().index.max())
           pd.DataFrame(out).to_csv("data/index_history.csv")
           PY
+      - name: Fetch other markets (for stress tests)
+        continue-on-error: true
+        run: |
+          python - <<'PY'
+          import yfinance as yf, pandas as pd
+          tick = {"^IXIC": "NASDAQ", "^NDX": "NASDAQ100", "^N225": "NIKKEI", "^FTSE": "FTSE100", "^GDAXI": "DAX", "^HSI": "HANGSENG", "^STOXX50E": "EUROSTOXX50"}
+          out = {}
+          for t, n in tick.items():
+              try:
+                  d = yf.download(t, start="1950-01-01", auto_adjust=False, progress=False)["Close"]
+                  out[n] = d.iloc[:, 0] if hasattr(d, "columns") else d
+                  print(n, out[n].dropna().index.min(), out[n].dropna().index.max())
+              except Exception as e:
+                  print("failed", n, e)
+          if out:
+              pd.DataFrame(out).to_csv("data/world_indexes.csv")
+          PY
       - name: Fetch FRED unemployment and credit spreads
         continue-on-error: true
         run: |
@@ -56,7 +73,7 @@ jobs:
           git config user.name "github-actions"
           git config user.email "actions@github.com"
           git add data/index_history.csv out/
-          git add data/macro.csv 2>/dev/null || true
+          git add data/macro.csv data/world_indexes.csv 2>/dev/null || true
           git commit -m "Index history and margin signal $(date -u +%F) [skip ci]" || echo "no changes"
           git pull --rebase
           git push
