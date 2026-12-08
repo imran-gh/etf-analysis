@@ -21,8 +21,12 @@ p = p.loc[:, p.iloc[:10].notna().all() & (p.notna().mean() > 0.98)].ffill(limit=
 d = p.pct_change(fill_method=None).iloc[1:]
 d = d.loc[:, ((d == 0).mean() < 0.15) & (d.abs().max() < 0.40)]
 m = (1 + d).resample("ME").prod() - 1
-m = m.loc[:"2026-10-31"]
-d = d.loc[:"2026-10-31"]
+# use complete months only: drop the current (partial) month
+last_full = (d.index[-1] + pd.Timedelta(days=1)).to_period("M").start_time - pd.Timedelta(days=1)
+if d.index[-1].is_month_end or (d.index[-1] + pd.offsets.BDay(1)).month != d.index[-1].month:
+    last_full = d.index[-1]
+m = m.loc[:last_full]
+d = d.loc[:last_full]
 # drop S&P 500 near-copies (VOO, IVV...) except SPY itself
 cl = d.corrwith(d["SPY"]); d = d.drop(columns=[c for c in cl[cl > 0.995].index if c != "SPY"])
 m = m[d.columns]

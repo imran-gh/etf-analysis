@@ -3,7 +3,7 @@ name: Fetch index history
 on:
   workflow_dispatch:
   push:
-    paths: [".github/workflows/fetch-index.yml", "scripts/margin_signal.py"]
+    paths: [".github/workflows/fetch-index.yml", "scripts/margin_signal.py", "scripts/market_signals.py"]
   schedule:
     - cron: "40 21 * * 1-5"   # every weekday, after the US market close
 
@@ -31,14 +31,32 @@ jobs:
               print(n, out[n].dropna().index.min(), out[n].dropna().index.max())
           pd.DataFrame(out).to_csv("data/index_history.csv")
           PY
+      - name: Fetch FRED unemployment and credit spreads
+        continue-on-error: true
+        run: |
+          python - <<'PY'
+          import pandas as pd
+          out = {}
+          for sid in ["UNRATE", "BAMLH0A0HYM2"]:
+              try:
+                  d = pd.read_csv(f"https://fred.stlouisfed.org/graph/fredgraph.csv?id={sid}", index_col=0, parse_dates=True, na_values=".")
+                  out[sid] = pd.to_numeric(d.iloc[:, 0], errors="coerce")
+                  print(sid, out[sid].dropna().index.min(), out[sid].dropna().index.max())
+              except Exception as e:
+                  print("failed", sid, e)
+          if out:
+              pd.concat(out, axis=1).loc["2000-01-01":].to_csv("data/macro.csv")
+          PY
       - name: Today's margin signal
         run: |
           if [ -f scripts/margin_signal.py ]; then python scripts/margin_signal.py; fi
+          if [ -f scripts/market_signals.py ]; then python scripts/market_signals.py; fi
       - name: Commit data
         run: |
           git config user.name "github-actions"
           git config user.email "actions@github.com"
-          git add data/index_history.csv out/ 2>/dev/null || git add data/index_history.csv
+          git add data/index_history.csv out/
+          git add data/macro.csv 2>/dev/null || true
           git commit -m "Index history and margin signal $(date -u +%F) [skip ci]" || echo "no changes"
           git pull --rebase
           git push

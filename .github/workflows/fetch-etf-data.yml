@@ -19,12 +19,19 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install yfinance pandas pyarrow requests
+      - run: pip install yfinance pandas pyarrow requests scipy
       - run: python scripts/fetch_etfs.py
+      - name: Refresh ETF screen
+        continue-on-error: true
+        run: |
+          python scripts/analyze.py data out
+          python scripts/combos_long.py
+          python scripts/make_dash_csv.py
+          python scripts/screen_summary.py
       - name: Commit data
         run: |
           git config user.name "github-actions"
           git config user.email "actions@github.com"
-          git add data/
+          git add data/ out/
           git commit -m "ETF data $(date -u +%F)" || echo "no changes"
           git push
