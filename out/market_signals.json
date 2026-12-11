@@ -1,8 +1,8 @@
 {
- "date": "2026-12-09",
- "sp500": 7258.06982421875,
+ "date": "2026-12-10",
+ "sp500": 7046.56982421875,
  "high": 7818.93017578125,
- "drawdown": -0.07173108583316645,
+ "drawdown": -0.09878082220952022,
  "dip": {
   "label": "\u26aa NORMAL",
   "desc": "within 10% of the high",
@@ -32,7 +32,7 @@
    {
     "name": "Credit stress (high-yield bond spread)",
     "warn": false,
-    "detail": "3.60% (+0.93 vs 3 months ago; warning at 5% or +1.5)"
+    "detail": "3.65% (+0.94 vs 3 months ago; warning at 5% or +1.5)"
    }
   ],
   "meaning": "No recession signs flashing."
@@ -40,7 +40,7 @@
  "dip_changed": false,
  "recession_changed": false,
  "previous": {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "dip": "\u26aa NORMAL",
   "recession": "\ud83d\udfe2 CALM"
  }
