@@ -1,5 +1,5 @@
 ticker,name,cagr,vol,max_drawdown,sharpe
 RTH,VanEck Retail ETF,0.1538,0.1657,-0.25,0.9606
-SPHQ,Invesco S&P 500 Quality ETF,0.1386,0.166,-0.3159,0.9327
-IWL,iShares Russell Top 200 ETF,0.1401,0.1707,-0.3271,0.9031
-XLV,State Street Health Care Select Sector SPDR ETF,0.1353,0.1638,-0.284,0.8892
+SPHQ,Invesco S&P 500 Quality ETF,0.1386,0.1661,-0.3159,0.9327
+IWL,iShares Russell Top 200 ETF,0.1401,0.1708,-0.3271,0.9031
+XLV,State Street Health Care Select Sector SPDR ETF,0.1353,0.1639,-0.284,0.8892

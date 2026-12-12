@@ -1,4 +1,2 @@
-universe=5861 downloaded=5861 rows=5517
+universe=5890 downloaded=5892 rows=5521
 missing:
-SCNC
-SCVA
