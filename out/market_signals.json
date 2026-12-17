@@ -1,8 +1,8 @@
 {
- "date": "2026-12-14",
- "sp500": 6984.580078125,
+ "date": "2026-12-16",
+ "sp500": 6974.080078125,
  "high": 7818.93017578125,
- "drawdown": -0.1067089843365795,
+ "drawdown": -0.10805187905029912,
  "dip": {
   "label": "\ud83d\udfe1 CORRECTION",
   "desc": "10\u201320% below the high",
@@ -22,7 +22,7 @@
    {
     "name": "Yield curve (10-year minus 3-month)",
     "warn": false,
-    "detail": "+0.60 points now; not inverted in the last 12 months"
+    "detail": "+0.62 points now; not inverted in the last 12 months"
    },
    {
     "name": "Unemployment (Sahm rule)",
@@ -32,16 +32,16 @@
    {
     "name": "Credit stress (high-yield bond spread)",
     "warn": false,
-    "detail": "3.85% (+1.14 vs 3 months ago; warning at 5% or +1.5)"
+    "detail": "3.91% (+1.15 vs 3 months ago; warning at 5% or +1.5)"
    }
   ],
   "meaning": "No recession signs flashing."
  },
- "dip_changed": true,
+ "dip_changed": false,
  "recession_changed": false,
  "previous": {
-  "date": "2026-12-11",
-  "dip": "\u26aa NORMAL",
+  "date": "2026-12-14",
+  "dip": "\ud83d\udfe1 CORRECTION",
   "recession": "\ud83d\udfe2 CALM"
  }
 }
