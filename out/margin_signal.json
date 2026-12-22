@@ -1,32 +1,32 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-21",
  "zone": "RED",
  "previous_zone": "RED",
  "changed": false,
- "trading_days_in_zone": 11,
- "sp500": 7301.330078125,
+ "trading_days_in_zone": 12,
+ "sp500": 7349.16015625,
  "high": 7818.93017578125,
  "high_date": "2026-10-06",
- "drawdown": -0.0661983271393689,
- "ma50": 7439.022587890625,
- "ma200": 7379.414514160157,
- "vix": 17.389999389648438,
- "yield_curve_10y_3m": 0.689000129699707,
+ "drawdown": -0.06008111198976296,
+ "ma50": 7429.774990234375,
+ "ma200": 7382.46021484375,
+ "vix": 17.0,
+ "yield_curve_10y_3m": 0.7069997787475586,
  "checks": [
   {
    "name": "S&P at least 15% below its high",
    "met": false,
-   "detail": "-6.6% vs high 7,819 (needs 6,646 or lower)"
+   "detail": "-6.0% vs high 7,819 (needs 6,646 or lower)"
   },
   {
    "name": "S&P above its 200-day average",
    "met": false,
-   "detail": "-1.1% vs 200-day avg 7,379"
+   "detail": "-0.5% vs 200-day avg 7,382"
   },
   {
    "name": "50-day average above 200-day average",
    "met": true,
-   "detail": "50-day 7,439 vs 200-day 7,379"
+   "detail": "50-day 7,430 vs 200-day 7,382"
   }
  ],
  "history": {
