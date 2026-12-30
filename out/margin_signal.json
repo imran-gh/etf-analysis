@@ -1,32 +1,32 @@
 {
- "date": "2026-12-28",
- "zone": "YELLOW",
+ "date": "2026-12-29",
+ "zone": "RED",
  "previous_zone": "YELLOW",
- "changed": false,
- "trading_days_in_zone": 2,
- "sp500": 7418.97021484375,
+ "changed": true,
+ "trading_days_in_zone": 1,
+ "sp500": 7393.39990234375,
  "high": 7818.93017578125,
  "high_date": "2026-10-06",
- "drawdown": -0.05115277307071453,
- "ma50": 7399.189384765625,
- "ma200": 7395.062814941406,
- "vix": 15.430000305175781,
- "yield_curve_10y_3m": 0.7260003089904785,
+ "drawdown": -0.054423081402563134,
+ "ma50": 7393.868583984375,
+ "ma200": 7398.868864746094,
+ "vix": 15.550000190734863,
+ "yield_curve_10y_3m": 0.7390003204345703,
  "checks": [
   {
    "name": "S&P at least 15% below its high",
    "met": false,
-   "detail": "-5.1% vs high 7,819 (needs 6,646 or lower)"
+   "detail": "-5.4% vs high 7,819 (needs 6,646 or lower)"
   },
   {
    "name": "S&P above its 200-day average",
-   "met": true,
-   "detail": "+0.3% vs 200-day avg 7,395"
+   "met": false,
+   "detail": "-0.1% vs 200-day avg 7,399"
   },
   {
    "name": "50-day average above 200-day average",
-   "met": true,
-   "detail": "50-day 7,399 vs 200-day 7,395"
+   "met": false,
+   "detail": "50-day 7,394 vs 200-day 7,399"
   }
  ],
  "history": {
@@ -34,22 +34,22 @@
    "1962-01-05",
    "2025-12-19"
   ],
-  "weeks": 1948,
-  "separate_periods": 40,
+  "weeks": 947,
+  "separate_periods": 50,
   "loan_per_1000": {
-   "lost": 0.31724845995893225,
-   "mean": 32.00398849574217,
-   "p10": -81.76692359077371,
-   "worst": -268.9033435709882
+   "lost": 0.43189017951425557,
+   "mean": 21.25167538153591,
+   "p10": -150.21174540065635,
+   "worst": -365.82262660510935
   },
   "lev2_per_1000": {
-   "worse": 0.36704312114989734,
-   "mean": 53.586044043381506,
-   "worst": -303.550356693362,
-   "abs_mean": 0.169100504322871,
-   "abs_up": 0.7186858316221766,
-   "abs_worst": -0.7230901251785397,
-   "dip_worst": -0.7799399468521303
+   "worse": 0.37486800422386485,
+   "mean": 64.29334729502759,
+   "worst": -312.9778798976184,
+   "abs_mean": 0.1801581554094375,
+   "abs_up": 0.6863780359028511,
+   "abs_worst": -0.7670325233187055,
+   "dip_worst": -0.8068195071804682
   }
  },
  "leveraged_etf": {
